@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FlightCode e FlightCodePI, firmware sperimentali per quadricotteri FPV con un configuratore USB in comune.">
+  <title>FlightCode — Firmware per quadricotteri FPV</title>
+  <link rel="icon" href="assets/flightcode-logo.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="./">
+        <img src="assets/flightcode-logo.png" alt="">
+        <span>FlightCode</span>
+      </a>
+      <nav aria-label="Navigazione principale">
+        <a href="#firmware">Firmware</a>
+        <a href="/configurator/">Configurator</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="titolo">
+      <div class="wrap">
+        <h1 id="titolo">Born to race.</h1>
+        <p>FlightCode è un firmware sperimentale per quadricotteri FPV in configurazione Quad X e modalità rate. Scegli la versione adatta alla tua scheda e configurala via USB.</p>
+        <div class="actions">
+          <a class="button" href="/configurator/">Apri il configuratore</a>
+          <a class="button secondary" href="https://youtu.be/JjHND97abkM">Guarda il video di volo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap firmware" id="firmware" aria-labelledby="titolo-firmware">
+      <h2 id="titolo-firmware">Scegli il firmware</h2>
+      <div class="cards">
+        <article class="card">
+          <p class="platform">STM32 <span aria-hidden="true">/</span> AT32</p>
+          <h3>FlightCode</h3>
+          <p>Per flight controller FPV come Mamba F411, CL Racing F4, Flywoo GOKU e HDZero Halo.</p>
+          <ul>
+            <li>OSD analogico o digitale secondo la scheda</li>
+            <li>Blackbox su flash o microSD sui modelli compatibili</li>
+            <li>Target AT32 in sviluppo, con validazione su hardware ancora in corso</li>
+          </ul>
+          <a href="https://github.com/tommyleo/FlightCode">Schede supportate e documentazione FlightCode</a>
+        </article>
+        <article class="card">
+          <p class="platform">RASPBERRY PI</p>
+          <h3>FlightCodePI</h3>
+          <p>Per chi assembla un flight controller con Raspberry Pi Pico 2 o Pico 2 W e un giroscopio esterno.</p>
+          <ul>
+            <li>Riceventi SBUS o ELRS/CRSF</li>
+            <li>OSD digitale tramite MSP</li>
+            <li>Firmware UF2 e flashing tramite USB BOOTSEL</li>
+          </ul>
+          <a href="https://github.com/tommyleo/FlightCodePI">Cablaggio e documentazione FlightCodePI</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap setup" aria-labelledby="titolo-configuratore">
+      <div>
+        <h2 id="titolo-configuratore">Un configuratore per entrambe le versioni</h2>
+        <p>Collega la scheda via USB da Chrome o Edge su desktop. Il configuratore rileva le funzioni del firmware e mostra le opzioni disponibili per PID, rates, filtri, telemetria e diagnostica.</p>
+      </div>
+      <a class="button" href="/configurator/">Apri il configuratore</a>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a href="https://github.com/tommyleo/FlightCodeConfigurator">FlightCode Configurator su GitHub</a>
+    <p class="photo-credit">Foto di <a href="https://commons.wikimedia.org/wiki/File:DRL_drones_race_through_the_Swatch_gate.jpg">Melanie Wallner</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · ridimensionata e ritagliata per la visualizzazione.</p>
+  </footer>
+</body>
+</html>
